@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareXpress — Tu salud sin esperas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ====== NAVBAR ====== -->
+    <header class="navbar">
+        <div class="nav-pill">
+            <img class="logo logo-img" src="Img/CAREXPRESS_Logo.png" alt="CareXpress">
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#citas">Citas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <a href="panel.html" class="btn-ingresar">Ingresar</a>
+        </div>
+    </header>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="inicio">
+        <img class="hero-shape" src="Img/Hero_Symbol_left.png" alt="" aria-hidden="true">
+        <div class="hero-content">
+            <img class="hero-logo" src="Img/CAREXPRESS_Logo.png" alt="CareXpress">
+            <h1 class="hero-title">Tu salud sin esperas</h1>
+            <button class="btn-pill" data-accion="agendar">Agenda tu cita</button>
+        </div>
+        <div class="hero-image">
+            <img src="Img/image 3.png" alt="Médico profesional de CareXpress"
+                 onerror="this.src='https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=800&q=80'">
+        </div>
+    </section>
+
+    <!-- ====== CÓMO FUNCIONA ====== -->
+    <section class="como-funciona" id="citas">
+        <img class="shape shape-circle shape-tl" src="Img/Vector _circulo.png" alt="" aria-hidden="true">
+        <img class="shape shape-leaves shape-tr" src="Img/Vector_hojas.png" alt="" aria-hidden="true">
+        <img class="shape shape-leaves shape-bl" src="Img/Vector_hojas.png" alt="" aria-hidden="true">
+        <img class="shape shape-circle shape-br" src="Img/Vector _circulo.png" alt="" aria-hidden="true">
+        <h2 class="title-dark">¿Cómo funciona?</h2>
+        <div class="pasos-row">
+            <article class="card-paso">
+                <span class="card-num">01</span>
+                <h3>Regístrate en la plataforma</h3>
+                <p>Crea tu cuenta en un segundo con tu correo y datos básicos.</p>
+            </article>
+            <article class="card-paso">
+                <span class="card-num">02</span>
+                <h3>Agenda tu cita médica</h3>
+                <p>Elige especialidad, médico, fecha y hora disponible.</p>
+            </article>
+            <article class="card-paso">
+                <span class="card-num">03</span>
+                <h3>Sigue tu turno en tiempo real</h3>
+                <p>Recibe alertas y monitorea tu turno desde el celular.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ====== SERVICIOS ====== -->
+    <section class="servicios" id="servicios">
+        <h2 class="title-light">Nuestros servicios</h2>
+        <div class="servicios-grid">
+            <article class="card-servicio">
+                <h3>Citas Médicas</h3>
+                <p>Agenda con el especialista que necesitas.</p>
+            </article>
+            <article class="card-servicio">
+                <h3>Turnos en tiempo real</h3>
+                <p>Sigue tu posición en la fila desde casa.</p>
+            </article>
+            <article class="card-servicio">
+                <h3>Alertas</h3>
+                <p>Recibe notificaciones cuando tu turno se acerca.</p>
+            </article>
+            <article class="card-servicio">
+                <h3>Historial médico</h3>
+                <p>Accede a tus citas y documentos anteriores.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ====== ESTADÍSTICAS ====== -->
+    <section class="estadisticas">
+        <img class="stat-shape stat-shape-x stat-shape-x-top" src="Img/Vector x.png" alt="" aria-hidden="true">
+        <img class="stat-shape stat-shape-x stat-shape-x-bottom" src="Img/Vector x.png" alt="" aria-hidden="true">
+        <img class="stat-shape stat-shape-clock" src="Img/Vector_reloj.png" alt="" aria-hidden="true">
+        <div class="stat">
+            <span class="stat-num" data-final="500" data-prefijo="+">+0</span>
+            <span class="stat-label">Pacientes atendidos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+            <span class="stat-num" data-final="98" data-sufijo="%">0%</span>
+            <span class="stat-label">Satisfacción</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+            <span class="stat-num" data-final="30" data-prefijo="-">-0</span>
+            <span class="stat-label">Minutos de espera reducidos</span>
+        </div>
+    </section>
+
+    <!-- ====== REGISTRO ====== -->
+    <section class="registro" id="contacto">
+        <div class="registro-info">
+            <h2>¿Listo para empezar?</h2>
+            <p>Crea tu cuenta y empieza a agendar tus citas sin esperas.</p>
+        </div>
+        <div class="registro-form">
+            <label>Nombre completo
+                <input type="text" id="reg-nombre" placeholder="Escribe tu nombre">
+            </label>
+            <label>Correo electrónico
+                <input type="email" id="reg-correo" placeholder="ejemplo@correo.com">
+            </label>
+            <label>Teléfono
+                <input type="tel" id="reg-telefono" placeholder="300 000 0000">
+            </label>
+            <button class="btn-teal" id="btn-registro">Registrarme</button>
+            <p class="form-msg" id="form-msg"></p>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img class="logo logo-footer-img" src="Img/CAREXPRESS_Logo.png" alt="CareXpress">
+                <p>plataforma de atención médica rápida</p>
+            </div>
+            <div class="footer-col">
+                <h4>Plataforma</h4>
+                <a href="#">citas</a>
+                <a href="#">servicios</a>
+                <a href="#">turnos</a>
+            </div>
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <a href="#">sobre nosotros</a>
+                <a href="#">contacto</a>
+                <a href="#">trabaja con nosotros</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <a href="#">ndavidperez@uniguajira.edu.co</a>
+                <a href="#">3217482592</a>
+                <a href="#">Riohacha, La Guajira</a>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <p class="footer-copy">© 2026 CareXpress. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- ====== MODAL: AGENDAR CITA (simulación) ====== -->
+    <div class="modal-overlay" id="modal-agendar">
+        <div class="modal">
+            <button class="modal-cerrar" data-cerrar>&times;</button>
+            <h3>Agenda tu cita</h3>
+            <label>Especialidad
+                <select id="cita-especialidad">
+                    <option>Medicina general</option>
+                    <option>Pediatría</option>
+                    <option>Cardiología</option>
+                    <option>Dermatología</option>
+                </select>
+            </label>
+            <label>Médico
+                <select id="cita-medico">
+                    <option>Dra. Ana Martínez</option>
+                    <option>Dr. Carlos Rico</option>
+                    <option>Dra. Laura Gómez</option>
+                </select>
+            </label>
+            <label>Fecha
+                <input type="date" id="cita-fecha">
+            </label>
+            <label>Hora
+                <select id="cita-hora">
+                    <option>8:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>2:00 PM</option>
+                    <option>4:00 PM</option>
+                </select>
+            </label>
+            <button class="btn-teal" id="btn-confirmar-cita">Confirmar cita</button>
+        </div>
+    </div>
+
+    <!-- ====== MODAL: SEGUIMIENTO DE TURNO (simulación) ====== -->
+    <div class="modal-overlay" id="modal-turno">
+        <div class="modal modal-turno">
+            <button class="modal-cerrar" data-cerrar>&times;</button>
+            <h3>Tu cita está agendada</h3>
+            <p class="turno-resumen" id="turno-resumen"></p>
+            <div class="turno-box">
+                <span class="turno-label">Tu turno</span>
+                <span class="turno-codigo">A-14</span>
+                <span class="turno-faltan" id="turno-faltan">Faltan 3 turnos · ~15 min</span>
+                <div class="turno-barra"><div class="turno-progreso" id="turno-progreso"></div></div>
+            </div>
+            <p class="turno-nota">Te avisaremos cuando tu turno esté cerca.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

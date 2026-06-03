@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareXpress — Mi panel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+
+    <div class="layout">
+
+        <!-- ====== MENÚ LATERAL ====== -->
+        <aside class="sidebar">
+            <div class="logo logo-side">
+                CARE<span class="logo-x">X<span class="rayo"></span></span>PRESS
+            </div>
+            <nav class="side-menu">
+                <a href="#" class="side-link activo" data-vista="inicio">Inicio</a>
+                <a href="#" class="side-link" data-vista="citas">Mis citas</a>
+                <a href="#" class="side-link" data-vista="historial">Historial</a>
+                <a href="#" class="side-link" data-vista="perfil">Perfil</a>
+            </nav>
+            <a href="index.html" class="btn-salir">Cerrar sesión</a>
+        </aside>
+
+        <!-- ====== CONTENIDO PRINCIPAL ====== -->
+        <main class="contenido">
+
+            <!-- Encabezado -->
+            <header class="top-bar">
+                <div>
+                    <h1 class="saludo">Hola, Neider 👋</h1>
+                    <p class="subsaludo">Bienvenido a tu panel de CareXpress</p>
+                </div>
+                <div class="avatar">NP</div>
+            </header>
+
+            <!-- ====== VISTA: INICIO ====== -->
+            <section class="vista activa" id="vista-inicio">
+
+                <!-- Tarjeta turno en tiempo real -->
+                <div class="card-turno">
+                    <div class="turno-header">
+                        <span class="turno-titulo">Tu turno actual</span>
+                        <span class="badge-vivo">● En vivo</span>
+                    </div>
+                    <div class="turno-codigo-grande">A-14</div>
+                    <p class="turno-info" id="panel-turno-info">Faltan 3 turnos · tiempo estimado 15 min</p>
+                    <div class="turno-barra"><div class="turno-progreso" id="panel-progreso"></div></div>
+                </div>
+
+                <!-- Tarjetas resumen -->
+                <div class="resumen-grid">
+                    <div class="card-resumen">
+                        <span class="resumen-num">2</span>
+                        <span class="resumen-label">Citas próximas</span>
+                    </div>
+                    <div class="card-resumen">
+                        <span class="resumen-num">8</span>
+                        <span class="resumen-label">Citas completadas</span>
+                    </div>
+                    <div class="card-resumen">
+                        <span class="resumen-num">1</span>
+                        <span class="resumen-label">Alertas nuevas</span>
+                    </div>
+                </div>
+
+                <!-- Próxima cita destacada -->
+                <h2 class="seccion-titulo">Tu próxima cita</h2>
+                <div class="card-cita destacada">
+                    <div class="cita-fecha-box">
+                        <span class="cita-dia">10</span>
+                        <span class="cita-mes">JUN</span>
+                    </div>
+                    <div class="cita-detalle">
+                        <h3>Medicina general</h3>
+                        <p>Dra. Ana Martínez · 10:00 AM</p>
+                        <p class="cita-lugar">Hospital Nuestra Señora de los Remedios</p>
+                    </div>
+                    <span class="cita-estado confirmada">Confirmada</span>
+                </div>
+            </section>
+
+            <!-- ====== VISTA: MIS CITAS ====== -->
+            <section class="vista" id="vista-citas">
+                <h2 class="seccion-titulo">Mis citas</h2>
+
+                <div class="card-cita">
+                    <div class="cita-fecha-box">
+                        <span class="cita-dia">10</span>
+                        <span class="cita-mes">JUN</span>
+                    </div>
+                    <div class="cita-detalle">
+                        <h3>Medicina general</h3>
+                        <p>Dra. Ana Martínez · 10:00 AM</p>
+                    </div>
+                    <span class="cita-estado confirmada">Confirmada</span>
+                </div>
+
+                <div class="card-cita">
+                    <div class="cita-fecha-box">
+                        <span class="cita-dia">18</span>
+                        <span class="cita-mes">JUN</span>
+                    </div>
+                    <div class="cita-detalle">
+                        <h3>Dermatología</h3>
+                        <p>Dr. Carlos Rico · 2:00 PM</p>
+                    </div>
+                    <span class="cita-estado pendiente">Pendiente</span>
+                </div>
+
+                <button class="btn-teal" id="btn-nueva-cita">+ Agendar nueva cita</button>
+            </section>
+
+            <!-- ====== VISTA: HISTORIAL ====== -->
+            <section class="vista" id="vista-historial">
+                <h2 class="seccion-titulo">Historial de citas</h2>
+
+                <div class="card-cita pasada">
+                    <div class="cita-fecha-box gris">
+                        <span class="cita-dia">02</span>
+                        <span class="cita-mes">MAY</span>
+                    </div>
+                    <div class="cita-detalle">
+                        <h3>Cardiología</h3>
+                        <p>Dra. Laura Gómez · 8:00 AM</p>
+                    </div>
+                    <span class="cita-estado completada">Completada</span>
+                </div>
+
+                <div class="card-cita pasada">
+                    <div class="cita-fecha-box gris">
+                        <span class="cita-dia">15</span>
+                        <span class="cita-mes">ABR</span>
+                    </div>
+                    <div class="cita-detalle">
+                        <h3>Medicina general</h3>
+                        <p>Dra. Ana Martínez · 11:00 AM</p>
+                    </div>
+                    <span class="cita-estado completada">Completada</span>
+                </div>
+
+                <div class="card-cita pasada">
+                    <div class="cita-fecha-box gris">
+                        <span class="cita-dia">28</span>
+                        <span class="cita-mes">MAR</span>
+                    </div>
+                    <div class="cita-detalle">
+                        <h3>Pediatría</h3>
+                        <p>Dr. Carlos Rico · 9:00 AM</p>
+                    </div>
+                    <span class="cita-estado completada">Completada</span>
+                </div>
+            </section>
+
+            <!-- ====== VISTA: PERFIL ====== -->
+            <section class="vista" id="vista-perfil">
+                <h2 class="seccion-titulo">Mi perfil</h2>
+                <div class="card-perfil">
+                    <div class="avatar-grande">NP</div>
+                    <div class="perfil-datos">
+                        <label>Nombre completo
+                            <input type="text" value="Neider Pérez">
+                        </label>
+                        <label>Correo electrónico
+                            <input type="email" value="ndavidperez@uniguajira.edu.co">
+                        </label>
+                        <label>Teléfono
+                            <input type="tel" value="3217482592">
+                        </label>
+                        <label>Ciudad
+                            <input type="text" value="Riohacha, La Guajira">
+                        </label>
+                        <button class="btn-teal">Guardar cambios</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- ====== MODAL: AGENDAR CITA ====== -->
+    <div class="modal-overlay" id="modal-agendar">
+        <div class="modal">
+            <button class="modal-cerrar" data-cerrar>&times;</button>
+            <h3>Agenda tu cita</h3>
+            <label>Especialidad
+                <select id="cita-especialidad">
+                    <option>Medicina general</option>
+                    <option>Pediatría</option>
+                    <option>Cardiología</option>
+                    <option>Dermatología</option>
+                </select>
+            </label>
+            <label>Médico
+                <select id="cita-medico">
+                    <option>Dra. Ana Martínez</option>
+                    <option>Dr. Carlos Rico</option>
+                    <option>Dra. Laura Gómez</option>
+                </select>
+            </label>
+            <label>Fecha
+                <input type="date" id="cita-fecha">
+            </label>
+            <label>Hora
+                <select id="cita-hora">
+                    <option>8:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>2:00 PM</option>
+                    <option>4:00 PM</option>
+                </select>
+            </label>
+            <button class="btn-teal" id="btn-confirmar-cita">Confirmar cita</button>
+            <p class="modal-msg" id="modal-msg"></p>
+        </div>
+    </div>
+
+    <script src="panel.js"></script>
+</body>
+</html>
